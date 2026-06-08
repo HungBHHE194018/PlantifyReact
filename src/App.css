@@ -1,0 +1,408 @@
+body {
+  background: #fbfdfb;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111827;
+}
+
+.plantify-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at right bottom, rgba(25, 135, 84, 0.08), transparent 35%),
+    linear-gradient(180deg, #ffffff 0%, #fbfdfb 100%);
+}
+
+/* NAVBAR */
+.main-navbar {
+  height: 78px;
+  padding: 0 34px;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid #eef2ee;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+  color: #111;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #149954;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 25px;
+}
+
+.nav-center {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-center a {
+  color: #111;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 13px 18px;
+  border-radius: 14px;
+  transition: 0.2s;
+}
+
+.nav-center a:hover {
+  background: #f2f6f2;
+  color: #149954;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right button,
+.back-btn {
+  border: none;
+  background: none;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.theme-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+.ai-btn,
+.login-btn {
+  padding: 12px 17px;
+  border-radius: 13px;
+  background: #f8faf8 !important;
+}
+
+.register-btn {
+  padding: 12px 19px;
+  border-radius: 22px;
+  background: #149954 !important;
+  color: white;
+}
+
+/* MAIN */
+.plant-detail {
+  width: min(1470px, 100%);
+  margin: 0 auto;
+  padding: 38px 12px 0;
+}
+
+.back-btn {
+  font-size: 17px;
+  margin: 0 0 26px 10px;
+  color: #1f2937;
+}
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+}
+
+.image-box {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.plant-img {
+  width: 100%;
+  height: 1000px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 20px;
+}
+
+.info-box {
+  padding: 12px 34px;
+}
+
+.level-badge {
+  display: inline-block;
+  background: #dcfce7;
+  color: #13884f;
+  padding: 7px 11px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.info-box h1 {
+  font-size: clamp(42px, 5vw, 66px);
+  line-height: 1.02;
+  margin: 0 0 12px;
+  font-weight: 900;
+  letter-spacing: -2px;
+}
+
+.info-box h3 {
+  color: #737373;
+  font-size: 25px;
+  font-style: italic;
+  font-weight: 400;
+  margin-bottom: 22px;
+}
+
+.tags {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.tags span {
+  font-size: 15px;
+  color: #222;
+  font-weight: 600;
+}
+
+.description {
+  color: #6b7280;
+  font-size: 21px;
+  line-height: 1.65;
+  max-width: 720px;
+  margin-bottom: 50px;
+}
+
+.care-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px 22px;
+}
+
+.care-card {
+  min-height: 96px;
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid #eef0ee;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(17, 24, 39, 0.04);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+}
+
+.care-icon {
+  width: 42px;
+  font-size: 35px;
+  line-height: 1;
+  text-align: center;
+  font-weight: 700;
+}
+
+.water {
+  color: #2b7de9;
+}
+
+.light {
+  color: #e6bd17;
+}
+
+.temp {
+  color: #e5484d;
+}
+
+.humidity {
+  color: #10a9c8;
+}
+
+.care-card p {
+  margin: 0 0 5px;
+  color: #8b8b8b;
+  font-size: 16px;
+}
+
+.care-card strong {
+  font-size: 17px;
+  color: #111;
+}
+
+.floating-btn {
+  position: fixed;
+  right: 28px;
+  bottom: 36px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: none;
+  background: #149954;
+  color: white;
+  font-size: 26px;
+  box-shadow: 0 12px 30px rgba(20, 153, 84, 0.35);
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .nav-center {
+    display: none;
+  }
+
+  .detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .plant-img {
+    height: 520px;
+  }
+
+  .info-box {
+    padding: 20px 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main-navbar {
+    padding: 0 16px;
+  }
+
+  .ai-btn,
+  .login-btn {
+    display: none;
+  }
+
+  .care-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-box h1 {
+    font-size: 42px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+}
+.brand-icon svg,
+.care-icon svg,
+.theme-btn svg,
+.floating-btn svg {
+  display: block;
+}
+
+.brand-icon,
+.care-icon,
+.theme-btn,
+.floating-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-btn,
+.back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.brand-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: #149954;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+}
+
+.brand-icon svg {
+  stroke-width: 2.2;
+}
+
+.theme-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.back-btn {
+  font-size: 17px;
+  margin: 0 0 26px 10px;
+  color: #1f2937;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.care-icon {
+  width: 42px;
+  height: 42px;
+  font-size: 34px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.care-icon svg {
+  stroke-width: 2;
+}
+
+.water {
+  color: #2b7de9;
+}
+
+.light {
+  color: #e6bd17;
+}
+
+.temp {
+  color: #e5484d;
+}
+
+.humidity {
+  color: #10a9c8;
+}
+
+.floating-btn {
+  position: fixed;
+  right: 28px;
+  bottom: 36px;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  border: none;
+  background: #149954;
+  color: #d9ff8f;
+  font-size: 29px;
+  box-shadow: 0 12px 30px rgba(20, 153, 84, 0.35);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.floating-btn svg {
+  stroke-width: 2.2;
+}
